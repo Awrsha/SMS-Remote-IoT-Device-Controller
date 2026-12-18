@@ -4,7 +4,7 @@
 
 ![SMS Control Banner](https://img.shields.io/badge/Android-SMS%20Control-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 [![API](https://img.shields.io/badge/API-24%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=24)
-[![License](https://img.shields.io/badge/License-appache-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Control your IoT devices remotely via SMS - No internet required**
 
@@ -61,17 +61,18 @@
 
 ---
 
-## 📸 Screenshots (Successfull Run on Andriod 16)
+## 📸 Screenshots
 
 <div align="center">
 
-| Home Screen | Icon | Status Monitor |
+| Home Screen | Commands Grid | Status Monitor |
 |------------|---------------|----------------|
-| ![Home](images/IMG_20260127_001031_134.jpg) | ![Commands](images/IMG_20260127_001031_391.jpg) | ![Status](images/IMG_20260127_001031_442.jpg) |
+| ![Home](https://via.placeholder.com/250x500/3DDC84/FFFFFF?text=Home+Screen) | ![Commands](https://via.placeholder.com/250x500/007AFF/FFFFFF?text=Commands) | ![Status](https://via.placeholder.com/250x500/34C759/FFFFFF?text=Status) |
 
-| Target SimCard Setup | Default Log |
-|------------|------------|
-| ![Alarm](images/IMG_20260127_001031_539.jpg) | ![Messages](images/IMG_20260127_001031_788.jpg) |
+| Alarm Setup | Message Log | Settings |
+|------------|------------|----------|
+| ![Alarm](https://via.placeholder.com/250x500/FF9500/FFFFFF?text=Alarm+Setup) | ![Messages](https://via.placeholder.com/250x500/5856D6/FFFFFF?text=Messages) | ![Settings](https://via.placeholder.com/250x500/FF2D55/FFFFFF?text=Settings) |
+
 </div>
 
 ---
@@ -87,8 +88,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Awrsha/Garden-Remote-Controller.git
-   cd Garden-Remote-Controller
+   git clone https://github.com/yourusername/sms-control.git
    cd sms-control
    ```
 

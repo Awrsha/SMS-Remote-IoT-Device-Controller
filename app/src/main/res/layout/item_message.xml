@@ -29,13 +29,29 @@
             android:lineSpacingExtra="2dp"
             android:letterSpacing="-0.01"/>
 
-        <TextView
-            android:id="@+id/timeText"
+        <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="end"
             android:layout_marginTop="4dp"
-            android:textSize="11sp"
-            android:letterSpacing="-0.01"/>
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/timeText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="11sp"
+                android:letterSpacing="-0.01"/>
+
+            <TextView
+                android:id="@+id/deliveryStatusText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:textSize="11sp"
+                android:letterSpacing="-0.01"
+                android:visibility="gone"/>
+        </LinearLayout>
     </LinearLayout>
 </LinearLayout>

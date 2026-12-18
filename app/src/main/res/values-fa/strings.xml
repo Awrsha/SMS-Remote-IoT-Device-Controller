@@ -1,0 +1,190 @@
+<resources>
+    <string name="app_name">کنترل‌کنندهٔ باغچه</string>
+
+    <!-- ===================== وضعیت اتصال ===================== -->
+    <string name="status_not_configured">تنظیم نشده</string>
+    <string name="status_connected">متصل: %1$s</string>
+    <string name="status_idle">غیرفعال: %1$s</string>
+    <string name="status_disconnected">قطع: %1$s</string>
+
+    <!-- ===================== صفحهٔ اصلی ===================== -->
+    <string name="label_commands">دستورها</string>
+    <string name="label_activity_log">تاریخچهٔ فعالیت</string>
+    <string name="label_manage">مدیریت</string>
+    <string name="no_status_data">هنوز داده‌ای دریافت نشده.\nبرای بروزرسانی ضربه بزن.</string>
+    <string name="command_icon">آیکون (اموجی)</string>
+    <string name="command_label">برچسب *</string>
+    <string name="command_description">توضیحات</string>
+    <string name="command_text">متن دستور *</string>
+    <string name="command_key">کلید دستور (اختیاری)</string>
+    <string name="command_toggleable">قابل روشن/خاموش کردن</string>
+    <string name="hint_device_name">اسم دستگاه</string>
+    <string name="hint_device_description">توضیح دستگاه</string>
+    <string name="hint_cmd">CMD</string>
+    <string name="hint_cmd_key">cmd_key</string>
+    <string name="hint_phone_number">۰۹۱۲۳۴۵۶۷۸۹</string>
+    <string name="btn_save">ذخیره</string>
+    <string name="current_time_prefix">زمان فعلی: %1$s</string>
+    <string name="board_time_prefix">زمان برد: %1$s</string>
+    <string name="time_diff_in_sync">اختلاف زمان: هماهنگ</string>
+    <string name="time_diff_behind">اختلاف زمان: %1$d ثانیه عقب‌تر</string>
+    <string name="time_diff_ahead">اختلاف زمان: %1$d ثانیه جلوتر</string>
+    <string name="no_response_received">پاسخی دریافت نشد</string>
+
+    <!-- ===================== برچسب/توضیح دستورهای پیش‌فرض =====================
+         توجه: فقط برچسب/توضیحی که تو رابط کاربری دیده می‌شه ترجمه شده. متن واقعی پیامکی
+         که به سخت‌افزار فرستاده می‌شه (CommandItem.command) همیشه انگلیسی می‌مونه، چون
+         فرم‌ور برد کلیدواژه‌های ثابت انگلیسی رو انتظار داره. -->
+    <string name="cmd_status_label">وضعیت</string>
+    <string name="cmd_status_desc">وضعیت سیستم</string>
+    <string name="cmd_rtc_label">ساعت برد</string>
+    <string name="cmd_rtc_desc">تنظیم تاریخ و ساعت</string>
+    <string name="cmd_sensors_label">سنسورها</string>
+    <string name="cmd_sensors_desc">درب و حرکت</string>
+    <string name="cmd_alarms_label">آژیرها</string>
+    <string name="cmd_alarms_desc">هشدارها</string>
+    <string name="cmd_led1_label">چراغ ۱</string>
+    <string name="cmd_led1_desc">روشنایی ۱ / پمپ آب</string>
+    <string name="cmd_led2_label">چراغ ۲</string>
+    <string name="cmd_led2_desc">روشنایی ۲</string>
+    <string name="cmd_led3_label">چراغ ۳</string>
+    <string name="cmd_led3_desc">روشنایی ۳</string>
+    <string name="cmd_water_label">آب</string>
+    <string name="cmd_water_desc">پمپ آب</string>
+    <string name="cmd_alarm1_label">آژیر ۱</string>
+    <string name="cmd_alarm1_desc">زمان‌بند چراغ ۱</string>
+    <string name="cmd_alarm2_label">آژیر ۲</string>
+    <string name="cmd_alarm2_desc">زمان‌بند چراغ ۲</string>
+    <string name="cmd_alarm3_label">آژیر ۳</string>
+    <string name="cmd_alarm3_desc">زمان‌بند پمپ آب</string>
+    <string name="cmd_temp_label">دما</string>
+    <string name="cmd_temp_desc">دمای محیط</string>
+    <string name="cmd_fan_label">فن</string>
+    <string name="cmd_fan_desc">فن</string>
+
+    <!-- ===================== منو ===================== -->
+    <string name="menu_voice_command">دستور صوتی</string>
+    <string name="menu_voice_help">راهنمای دستور صوتی</string>
+    <string name="menu_refresh_all">بروزرسانی همه</string>
+    <string name="menu_auto_refresh">بروزرسانی خودکار (۵ دقیقه)</string>
+    <string name="menu_add_command">افزودن دستور</string>
+    <string name="menu_quick_commands">دستورهای سریع</string>
+    <string name="menu_clear_log">پاک‌کردن تاریخچه</string>
+    <string name="menu_settings">تنظیمات</string>
+    <string name="menu_backup">پشتیبان‌گیری</string>
+    <string name="menu_battery_optimization">معافیت از بهینه‌سازی باتری</string>
+    <string name="msg_auto_refresh_on">بروزرسانی خودکار فعال شد (هر ۵ دقیقه)</string>
+    <string name="msg_auto_refresh_off">بروزرسانی خودکار غیرفعال شد</string>
+
+    <!-- ===================== پیام‌های عمومی ===================== -->
+    <string name="msg_settings_saved">تنظیمات ذخیره شد</string>
+    <string name="msg_history_cleared">تاریخچه پاک شد</string>
+    <string name="msg_command_added">دستور اضافه شد</string>
+    <string name="msg_command_updated">دستور بروزرسانی شد</string>
+    <string name="msg_command_disabled">%1$s غیرفعال شد</string>
+    <string name="msg_command_enabled">%1$s فعال شد</string>
+    <string name="msg_configure_phone_first">لطفاً اول شمارهٔ موبایل رو تو تنظیمات وارد کن</string>
+    <string name="msg_configure_phone_first_short">لطفاً اول شمارهٔ موبایل رو وارد کن</string>
+    <string name="msg_sms_error">خطای پیامک: %1$s</string>
+    <string name="msg_label_command_required">برچسب و متن دستور الزامی‌ان</string>
+    <string name="msg_refreshing">در حال بروزرسانی…</string>
+    <string name="msg_invalid_value">مقدار نامعتبر</string>
+    <string name="msg_invalid_phone">فرمت شمارهٔ موبایل نامعتبره (فقط رقم، با یا بدون + در ابتدا)</string>
+    <string name="msg_alarms_first">لطفاً اول آژیرها رو روشن کن</string>
+    <string name="msg_rtc_success">ساعت برد با موفقیت تنظیم شد ✓</string>
+    <string name="msg_backup_created">پشتیبان‌گیری با موفقیت انجام شد ✓</string>
+    <string name="msg_device_lock_required">برای فعال کردن این گزینه، اول باید PIN/الگو/اثر انگشت روی خود گوشی تنظیم کنی</string>
+    <string name="msg_device_unlock_failed">قفل باز نشد</string>
+    <string name="msg_battery_already_exempt">اپ از قبل از بهینه‌سازی باتری معاف شده</string>
+    <string name="msg_battery_settings_unavailable">امکان باز کردن تنظیمات نبود</string>
+    <string name="msg_mic_permission_needed">دسترسی میکروفون رو بده، بعد دوباره لمس کن</string>
+    <string name="msg_voice_unavailable">قابلیت تشخیص گفتار روی این گوشی در دسترس نیست</string>
+    <string name="msg_voice_not_understood">متوجه دستور «%1$s» نشدم</string>
+    <string name="msg_voice_command_unavailable">این دستور در دسترس نیست</string>
+    <string name="msg_voice_executed">دستور صوتی: %1$s %2$s</string>
+    <string name="msg_voice_executed_simple">دستور صوتی: %1$s</string>
+    <string name="word_on">روشن</string>
+    <string name="word_off">خاموش</string>
+
+    <!-- ===================== دیالوگ تنظیمات ===================== -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_target_phone">شمارهٔ موبایل مقصد</string>
+    <string name="settings_response_timeout">مهلت انتظار پاسخ</string>
+    <string name="settings_seconds">ثانیه</string>
+    <string name="settings_notifications">اعلان‌ها</string>
+    <string name="settings_vibrate">لرزش هنگام دریافت پاسخ</string>
+    <string name="settings_sound">صدا هنگام دریافت پاسخ</string>
+    <string name="settings_security">امنیت</string>
+    <string name="settings_automation">اتوماسیون</string>
+    <string name="settings_auto_fan">روشن‌کردن خودکار فن بالای دما</string>
+    <string name="settings_temp_threshold">آستانه</string>
+    <string name="settings_sim_card">سیم‌کارت ارسال</string>
+    <string name="settings_app_lock">نیاز به باز کردن قفل (PIN/اثرانگشت) هنگام باز شدن اپ</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_sms_count">پیامک‌های ارسالی این ماه: %1$d</string>
+    <string name="settings_app_version">نسخهٔ اپ: ۲.۰.۰</string>
+    <string name="btn_cancel">لغو</string>
+
+    <!-- ===================== دیالوگ RTC ===================== -->
+    <string name="rtc_title">تنظیم تاریخ و ساعت برد</string>
+    <string name="rtc_pick_date">انتخاب تاریخ</string>
+    <string name="rtc_pick_time">انتخاب ساعت</string>
+    <string name="rtc_use_current_time">استفاده از زمان فعلی گوشی</string>
+    <string name="rtc_calendar_gregorian">میلادی</string>
+    <string name="rtc_calendar_jalali">شمسی</string>
+    <string name="btn_send">ارسال</string>
+
+    <!-- ===================== دیالوگ آژیر ===================== -->
+    <string name="alarm_title_format">تنظیم %1$s</string>
+    <string name="alarm_pick_start_time">انتخاب زمان شروع</string>
+    <string name="alarm_duration_minutes">مدت زمان (دقیقه)</string>
+
+    <!-- ===================== دیالوگ افزودن/ویرایش دستور ===================== -->
+    <string name="add_command_title">افزودن دستور</string>
+    <string name="edit_command_title">ویرایش دستور</string>
+    <string name="btn_add">افزودن</string>
+
+    <!-- ===================== دیالوگ گزینه‌های دستور ===================== -->
+    <string name="option_disable">غیرفعال کردن</string>
+    <string name="option_enable">فعال کردن</string>
+    <string name="option_edit">ویرایش</string>
+    <string name="option_copy">کپی</string>
+    <string name="option_delete">حذف</string>
+
+    <!-- ===================== دستورهای سریع ===================== -->
+    <string name="quick_commands_title">دستورهای سریع</string>
+    <string name="quick_all_off">🔴 خاموش کردن همه</string>
+    <string name="quick_all_on">🟢 روشن کردن همه</string>
+    <string name="quick_restart">🔄 ری‌استارت</string>
+    <string name="quick_emergency">⚠️ اضطراری</string>
+
+    <!-- ===================== دیالوگ پاک‌کردن تاریخچه ===================== -->
+    <string name="clear_log_title">پاک‌کردن تاریخچه</string>
+    <string name="clear_log_message">مطمئنی؟</string>
+    <string name="btn_clear">پاک کردن</string>
+
+    <!-- ===================== دیالوگ بهینه‌سازی باتری ===================== -->
+    <string name="battery_dialog_title">معافیت از بهینه‌سازی باتری</string>
+    <string name="battery_dialog_message">بعضی گوشی‌ها (سامسونگ، شیائومی و مشابه) اگه اپ رو از بهینه‌سازی باتری معاف نکنی، دریافت پیامک تو پس‌زمینه رو محدود می‌کنن و ممکنه جواب دستگاه دیر برسه یا اصلاً نرسه. پیشنهاد می‌شه این مجوز رو بدی.</string>
+    <string name="battery_dialog_positive">برو به تنظیمات</string>
+    <string name="battery_dialog_negative">بعداً</string>
+
+    <!-- ===================== قفل اپ ===================== -->
+    <string name="app_lock_title">باز کردن قفل</string>
+    <string name="app_lock_description">برای دسترسی به کنترل باغچه، هویتت رو تایید کن</string>
+
+    <!-- ===================== راهنمای دستور صوتی ===================== -->
+    <string name="voice_help_title">🎤 راهنمای دستور صوتی</string>
+    <string name="voice_help_intro">برای هر دستور، اسم دستگاه رو با «روشن کن» یا «خاموش کن» بگو. مثال‌ها:\n</string>
+    <string name="voice_help_on_example">   «%1$s رو روشن کن»\n</string>
+    <string name="voice_help_off_example">   «%1$s رو خاموش کن»\n\n</string>
+    <string name="voice_help_status_hint">   بگو «وضعیت»\n\n</string>
+    <string name="voice_help_footer">اگه فقط اسم دستگاه رو بگی بدون روشن/خاموش، وضعیتش برعکس می‌شه.\nتوجه: هر دستوری که از منو یا کارت‌ها غیرفعال کرده باشی، با صدا هم قابل اجرا نیست.</string>
+    <string name="voice_help_dismiss">متوجه شدم</string>
+    <string name="voice_help_try">امتحان کن</string>
+    <string name="voice_prompt">دستور رو بگو، مثلاً «آب رو روشن کن»</string>
+
+    <!-- ===================== تغییرات این نسخه ===================== -->
+    <string name="whats_new_title">🎉 تغییرات این نسخه</string>
+    <string name="whats_new_body">• اپ دوزبانه شد: هر وقت خواستی از تنظیمات بین فارسی و انگلیسی سوییچ کن\n• دستور صوتی: به فارسی یا انگلیسی بگو چی می‌خوای\n• ساعت برد (RTC) با نمایش زندهٔ زمان و نشانگر اختلاف\n• وضعیت تحویل پیامک (ارسال‌شد/تحویل‌شد)\n• قفل امنیتی اختیاری (PIN/اثرانگشت)\n• دستورهای غیرفعال خودکار می‌رن ته لیست</string>
+</resources>

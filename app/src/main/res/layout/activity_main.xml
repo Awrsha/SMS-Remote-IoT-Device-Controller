@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F2F2F7"
+    android:background="@color/bg_screen"
     tools:context=".MainActivity">
 
     <com.google.android.material.appbar.AppBarLayout
@@ -20,7 +20,7 @@
             android:background="@android:color/transparent"
             app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
             app:title="@string/app_name"
-            app:titleTextColor="#1C1C1E"
+            app:titleTextColor="@color/text_primary"
             android:elevation="0dp"/>
 
         <LinearLayout
@@ -37,7 +37,7 @@
                 android:layout_height="wrap_content"
                 app:cardCornerRadius="20dp"
                 app:cardElevation="0dp"
-                app:cardBackgroundColor="#FFFFFF"
+                app:cardBackgroundColor="@color/surface"
                 android:layout_marginBottom="12dp">
 
                 <LinearLayout
@@ -56,13 +56,13 @@
                             android:id="@+id/statusBadge"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Not Configured"
+                            android:text="@string/status_not_configured"
                             android:paddingStart="14dp"
                             android:paddingEnd="14dp"
                             android:paddingTop="7dp"
                             android:paddingBottom="7dp"
                             android:background="@drawable/badge_offline"
-                            android:textColor="#FFFFFF"
+                            android:textColor="@color/text_on_accent"
                             android:textSize="13sp"
                             android:textStyle="bold"
                             android:letterSpacing="-0.02"/>
@@ -76,14 +76,14 @@
                             android:layout_width="24dp"
                             android:layout_height="24dp"
                             android:src="@android:drawable/ic_menu_info_details"
-                            android:tint="#8E8E93"
+                            android:tint="@color/text_secondary"
                             android:alpha="0.6"/>
                     </LinearLayout>
 
                     <View
                         android:layout_width="match_parent"
                         android:layout_height="1dp"
-                        android:background="#F2F2F7"
+                        android:background="@color/divider"
                         android:layout_marginTop="16dp"
                         android:layout_marginBottom="16dp"/>
 
@@ -91,21 +91,49 @@
                         android:id="@+id/statusDescriptionText"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="No status data available yet.\nTap refresh to update."
+                        android:text="@string/no_status_data"
                         android:textSize="14sp"
-                        android:textColor="#3C3C43"
+                        android:textColor="@color/text_body"
                         android:alpha="0.8"
                         android:letterSpacing="-0.01"
                         android:lineSpacingExtra="3dp"
-                        android:fontFamily="monospace"/>
+                        android:fontFamily="monospace"
+                        android:visibility="gone"/>
+
+                    <!-- Skeleton placeholder shown before the first Status reply ever arrives,
+                         instead of a blank/empty-looking card. -->
+                    <LinearLayout
+                        android:id="@+id/statusSkeletonContainer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="visible">
+
+                        <View
+                            android:layout_width="140dp"
+                            android:layout_height="12dp"
+                            android:layout_marginBottom="8dp"
+                            android:background="@drawable/bg_input_samsung"/>
+
+                        <View
+                            android:layout_width="200dp"
+                            android:layout_height="12dp"
+                            android:layout_marginBottom="8dp"
+                            android:background="@drawable/bg_input_samsung"/>
+
+                        <View
+                            android:layout_width="100dp"
+                            android:layout_height="12dp"
+                            android:background="@drawable/bg_input_samsung"/>
+                    </LinearLayout>
 
                     <TextView
                         android:id="@+id/lastUpdateText"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Current Time: --:--:--"
+                        android:text="@string/current_time_placeholder"
                         android:textSize="12sp"
-                        android:textColor="#8E8E93"
+                        android:textColor="@color/text_secondary"
                         android:layout_marginTop="6dp"
                         android:visibility="visible"
                         android:letterSpacing="-0.01"/>
@@ -114,9 +142,20 @@
                         android:id="@+id/boardTimeText"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Board Time: --:--:--"
+                        android:text="@string/board_time_placeholder"
                         android:textSize="12sp"
-                        android:textColor="#8E8E93"
+                        android:textColor="@color/text_secondary"
+                        android:layout_marginTop="2dp"
+                        android:visibility="visible"
+                        android:letterSpacing="-0.01"/>
+
+                    <TextView
+                        android:id="@+id/boardTimeDiffText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:textSize="12sp"
+                        android:textColor="@color/text_secondary"
                         android:layout_marginTop="2dp"
                         android:visibility="visible"
                         android:letterSpacing="-0.01"/>
@@ -166,20 +205,22 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Commands"
+                    android:text="@string/label_commands"
                     android:textSize="24sp"
                     android:textStyle="bold"
-                    android:textColor="#1C1C1E"
+                    android:textColor="@color/text_primary"
                     android:letterSpacing="-0.02"/>
 
                 <TextView
+                    android:id="@+id/manageCommandsButton"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Manage"
+                    android:text="@string/label_manage"
                     android:textSize="14sp"
-                    android:textColor="#007AFF"
+                    android:textColor="@color/accent_blue"
                     android:textStyle="bold"
                     android:padding="8dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
                     android:clickable="true"
                     android:focusable="true"/>
             </LinearLayout>
@@ -198,10 +239,10 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Activity Log"
+                android:text="@string/label_activity_log"
                 android:textSize="24sp"
                 android:textStyle="bold"
-                android:textColor="#1C1C1E"
+                android:textColor="@color/text_primary"
                 android:letterSpacing="-0.02"
                 android:layout_marginTop="32dp"
                 android:layout_marginBottom="16dp"/>
@@ -211,18 +252,16 @@
                 android:layout_height="wrap_content"
                 app:cardCornerRadius="20dp"
                 app:cardElevation="0dp"
-                app:cardBackgroundColor="#FFFFFF">
+                app:cardBackgroundColor="@color/surface">
 
                 <androidx.recyclerview.widget.RecyclerView
                     android:id="@+id/messagesRecyclerView"
                     android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:minHeight="200dp"
-                    android:maxHeight="400dp"
-                    android:nestedScrollingEnabled="false"
+                    android:layout_height="400dp"
+                    android:nestedScrollingEnabled="true"
                     android:clipToPadding="false"
                     android:padding="12dp"
-                    android:overScrollMode="never"
+                    android:overScrollMode="always"
                     tools:listitem="@layout/item_message"/>
             </androidx.cardview.widget.CardView>
 

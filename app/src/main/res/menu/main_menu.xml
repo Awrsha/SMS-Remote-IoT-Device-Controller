@@ -3,40 +3,63 @@
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
     <item
+        android:id="@+id/action_voice_command"
+        android:icon="@android:drawable/ic_btn_speak_now"
+        android:title="@string/menu_voice_command"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_voice_help"
+        android:icon="@android:drawable/ic_menu_help"
+        android:title="@string/menu_voice_help"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_commands_guide"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="@string/menu_commands_guide"
+        app:showAsAction="never" />
+
+    <item
         android:id="@+id/action_refresh_all"
         android:icon="@android:drawable/ic_menu_rotate"
-        android:title="Refresh All"
+        android:title="@string/menu_refresh_all"
         app:showAsAction="ifRoom" />
 
     <item
         android:id="@+id/action_auto_refresh"
         android:checkable="true"
-        android:title="Auto-Refresh (5 min)"
+        android:title="@string/menu_auto_refresh"
         app:showAsAction="never" />
 
     <item
         android:id="@+id/action_add_command"
-        android:title="Add Command"
+        android:title="@string/menu_add_command"
         app:showAsAction="never" />
 
     <item
         android:id="@+id/action_quick_commands"
-        android:title="Quick Commands"
+        android:title="@string/menu_quick_commands"
         app:showAsAction="never" />
 
     <item
         android:id="@+id/action_clear_log"
-        android:title="Clear Log"
+        android:title="@string/menu_clear_log"
         app:showAsAction="never" />
 
     <item
         android:id="@+id/action_settings"
-        android:title="Settings"
+        android:title="@string/menu_settings"
         app:showAsAction="never" />
 
     <item
         android:id="@+id/action_backup"
-        android:title="Backup"
+        android:title="@string/menu_backup"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_battery_optimization"
+        android:title="@string/menu_battery_optimization"
         app:showAsAction="never" />
 
 </menu>

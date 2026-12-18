@@ -3,7 +3,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:padding="24dp"
-    android:background="#FFFFFF">
+    android:background="@color/surface">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -13,10 +13,10 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Icon (Emoji)"
+            android:text="@string/command_icon"
             android:textSize="13sp"
             android:textStyle="bold"
-            android:textColor="#1C1C1E"
+            android:textColor="@color/text_primary"
             android:letterSpacing="0.01"
             android:layout_marginBottom="8dp"/>
 
@@ -28,7 +28,7 @@
             android:inputType="text"
             android:padding="16dp"
             android:background="@drawable/bg_input_samsung"
-            android:textColor="#1C1C1E"
+            android:textColor="@color/text_primary"
             android:textSize="32sp"
             android:gravity="center"
             android:maxLength="2"
@@ -37,10 +37,10 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Label *"
+            android:text="@string/command_label"
             android:textSize="13sp"
             android:textStyle="bold"
-            android:textColor="#1C1C1E"
+            android:textColor="@color/text_primary"
             android:letterSpacing="0.01"
             android:layout_marginBottom="8dp"/>
 
@@ -48,22 +48,22 @@
             android:id="@+id/labelInput"
             android:layout_width="match_parent"
             android:layout_height="54dp"
-            android:hint="Device Name"
+            android:hint="@string/hint_device_name"
             android:inputType="text"
             android:paddingStart="16dp"
             android:paddingEnd="16dp"
             android:background="@drawable/bg_input_samsung"
-            android:textColor="#1C1C1E"
+            android:textColor="@color/text_primary"
             android:textSize="16sp"
             android:layout_marginBottom="24dp"/>
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Description"
+            android:text="@string/command_description"
             android:textSize="13sp"
             android:textStyle="bold"
-            android:textColor="#1C1C1E"
+            android:textColor="@color/text_primary"
             android:letterSpacing="0.01"
             android:layout_marginBottom="8dp"/>
 
@@ -71,22 +71,22 @@
             android:id="@+id/descInput"
             android:layout_width="match_parent"
             android:layout_height="54dp"
-            android:hint="Device description"
+            android:hint="@string/hint_device_description"
             android:inputType="text"
             android:paddingStart="16dp"
             android:paddingEnd="16dp"
             android:background="@drawable/bg_input_samsung"
-            android:textColor="#1C1C1E"
+            android:textColor="@color/text_primary"
             android:textSize="16sp"
             android:layout_marginBottom="24dp"/>
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Command Text *"
+            android:text="@string/command_text"
             android:textSize="13sp"
             android:textStyle="bold"
-            android:textColor="#1C1C1E"
+            android:textColor="@color/text_primary"
             android:letterSpacing="0.01"
             android:layout_marginBottom="8dp"/>
 
@@ -94,22 +94,22 @@
             android:id="@+id/commandInput"
             android:layout_width="match_parent"
             android:layout_height="54dp"
-            android:hint="CMD"
+            android:hint="@string/hint_cmd"
             android:inputType="text"
             android:paddingStart="16dp"
             android:paddingEnd="16dp"
             android:background="@drawable/bg_input_samsung"
-            android:textColor="#1C1C1E"
+            android:textColor="@color/text_primary"
             android:textSize="16sp"
             android:layout_marginBottom="24dp"/>
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Command Key (optional)"
+            android:text="@string/command_key"
             android:textSize="13sp"
             android:textStyle="bold"
-            android:textColor="#1C1C1E"
+            android:textColor="@color/text_primary"
             android:letterSpacing="0.01"
             android:layout_marginBottom="8dp"/>
 
@@ -117,12 +117,12 @@
             android:id="@+id/keyInput"
             android:layout_width="match_parent"
             android:layout_height="54dp"
-            android:hint="cmd_key"
+            android:hint="@string/hint_cmd_key"
             android:inputType="text"
             android:paddingStart="16dp"
             android:paddingEnd="16dp"
             android:background="@drawable/bg_input_samsung"
-            android:textColor="#1C1C1E"
+            android:textColor="@color/text_primary"
             android:textSize="16sp"
             android:layout_marginBottom="24dp"/>
 
@@ -138,9 +138,9 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Toggleable (On/Off)"
+                android:text="@string/command_toggleable"
                 android:textSize="16sp"
-                android:textColor="#1C1C1E"
+                android:textColor="@color/text_primary"
                 android:letterSpacing="-0.01"/>
 
             <Switch
@@ -155,7 +155,7 @@
             android:layout_height="wrap_content"
             android:text="* Required fields"
             android:textSize="12sp"
-            android:textColor="#8E8E93"
+            android:textColor="@color/text_secondary"
             android:layout_marginTop="16dp"
             android:gravity="center"/>
 

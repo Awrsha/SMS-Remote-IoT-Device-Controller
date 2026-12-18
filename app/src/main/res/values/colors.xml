@@ -2,4 +2,52 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Screen / surfaces -->
+    <color name="bg_screen">#F2F2F7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_muted">#F2F2F7</color>
+    <color name="surface_disabled">#EEEEEE</color>
+    <color name="surface_alert">#FFE5E3</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1C1C1E</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="text_body">#3C3C43</color>
+    <color name="text_on_accent">#FFFFFF</color>
+
+    <!-- Lines / borders -->
+    <color name="divider">#F2F2F7</color>
+    <color name="border">#E5E5EA</color>
+    <color name="border_soft">#E0E0E0</color>
+
+    <!-- Accents -->
+    <color name="accent_blue">#007AFF</color>
+    <color name="accent_green">#34C759</color>
+    <color name="accent_red">#FF3B30</color>
+    <color name="accent_orange">#FF9500</color>
+
+    <!-- Chat bubbles -->
+    <color name="bubble_sent_bg">#007AFF</color>
+    <color name="bubble_received_bg">#E9E9EB</color>
+
+    <!-- Toggle switch track -->
+    <color name="toggle_track_off">#E9E9EB</color>
+    <color name="toggle_track_off_alt">#D1D1D6</color>
+    <color name="toggle_track_on">#34C759</color>
+    <color name="toggle_thumb">#FFFFFF</color>
+
+    <!-- Status badges -->
+    <color name="badge_online_bg">#34C759</color>
+    <color name="badge_idle_bg">#FF9500</color>
+    <color name="badge_offline_bg">#FF3B30</color>
+    <color name="status_connected_bg">#E3FCEF</color>
+    <color name="status_disconnected_bg">#FFEBE6</color>
+
+    <!-- Shadows / overlays (light: dark scrim; night flips this to a subtle glow) -->
+    <color name="shadow_soft">#08000000</color>
+    <color name="shadow_soft_2">#05000000</color>
+    <color name="shadow_soft_3">#30000000</color>
+    <color name="highlight_soft">#05FFFFFF</color>
+    <color name="highlight_soft_2">#00FFFFFF</color>
 </resources>

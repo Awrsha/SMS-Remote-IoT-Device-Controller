@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Door frame -->
+    <path
+        android:pathData="M5,3 L19,3 L19,21 L5,21 Z"
+        android:strokeColor="#1C1C1E"
+        android:strokeWidth="1.6"
+        android:fillColor="@android:color/transparent"/>
+
+    <!-- Dark doorway gap, visible once the panel swings away -->
+    <path
+        android:pathData="M6.4,4.2 L17.6,4.2 L17.6,19.8 L6.4,19.8 Z"
+        android:fillColor="#3A3A3C"/>
+
+    <!-- Door panel, swung open on its hinge (left edge) -->
+    <path
+        android:pathData="M6.4,4.2 L13,6 L13,18 L6.4,19.8 Z"
+        android:fillColor="#8E8E93"/>
+
+    <!-- Doorknob on the open panel -->
+    <path
+        android:pathData="M11.3,12 m-1,0 a1,1 0,1 0,2 0 a1,1 0,1 0,-2 0"
+        android:fillColor="#1C1C1E"/>
+</vector>

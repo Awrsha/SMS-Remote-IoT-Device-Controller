@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen / surfaces -->
+    <color name="bg_screen">#000000</color>
+    <color name="surface">#1C1C1E</color>
+    <color name="surface_muted">#2C2C2E</color>
+    <color name="surface_disabled">#2C2C2E</color>
+    <color name="surface_alert">#4A1F1D</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#98989D</color>
+    <color name="text_body">#EBEBF5</color>
+
+    <!-- Lines / borders -->
+    <color name="divider">#38383A</color>
+    <color name="border">#38383A</color>
+    <color name="border_soft">#38383A</color>
+
+    <!-- Accents (Apple's dark-mode variants read slightly brighter for contrast) -->
+    <color name="accent_blue">#0A84FF</color>
+    <color name="accent_green">#32D74B</color>
+    <color name="accent_red">#FF453A</color>
+    <color name="accent_orange">#FF9F0A</color>
+
+    <!-- Chat bubbles -->
+    <color name="bubble_sent_bg">#0A84FF</color>
+    <color name="bubble_received_bg">#2C2C2E</color>
+
+    <!-- Toggle switch track -->
+    <color name="toggle_track_off">#39393D</color>
+    <color name="toggle_track_off_alt">#48484A</color>
+    <color name="toggle_track_on">#32D74B</color>
+
+    <!-- Status badges -->
+    <color name="badge_online_bg">#32D74B</color>
+    <color name="badge_idle_bg">#FF9F0A</color>
+    <color name="badge_offline_bg">#FF453A</color>
+    <color name="status_connected_bg">#1D3B2A</color>
+    <color name="status_disconnected_bg">#3B211D</color>
+
+    <!-- Shadows: a pure-black scrim disappears against a black screen, so dark mode
+         uses a soft light glow instead of a dark drop-shadow for the same depth cue. -->
+    <color name="shadow_soft">#14FFFFFF</color>
+    <color name="shadow_soft_2">#0AFFFFFF</color>
+    <color name="shadow_soft_3">#40000000</color>
+</resources>

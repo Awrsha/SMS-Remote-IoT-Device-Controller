@@ -1,30 +1,43 @@
-<!-- res/values/themes.xml -->
+<!-- res/values/themes.xml
+     Single definition of Theme.SMSControl for BOTH light and dark mode. All colors are
+     @color/ token references (see colors.xml / values-night/colors.xml), so this one style
+     automatically renders correctly in both modes; no duplicate light/dark theme files to
+     keep in sync (that duplication is what caused the crash we fixed earlier). -->
 <resources xmlns:tools="http://schemas.android.com/tools">
     <style name="Theme.SMSControl" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <item name="colorPrimary">#007AFF</item>
-        <item name="colorPrimaryVariant">#0051D5</item>
-        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="colorPrimaryVariant">@color/accent_blue</item>
+        <item name="colorOnPrimary">@color/text_on_accent</item>
 
-        <item name="colorSecondary">#34C759</item>
-        <item name="colorSecondaryVariant">#248A3D</item>
-        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondary">@color/accent_green</item>
+        <item name="colorSecondaryVariant">@color/accent_green</item>
+        <item name="colorOnSecondary">@color/text_on_accent</item>
 
-        <item name="android:statusBarColor">#F2F2F7</item>
-        <item name="android:navigationBarColor">#F2F2F7</item>
-        <item name="android:windowLightStatusBar">true</item>
-        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="android:statusBarColor">@color/bg_screen</item>
+        <item name="android:navigationBarColor">@color/bg_screen</item>
+        <item name="android:windowLightStatusBar">@bool/is_light_theme</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">@bool/is_light_theme</item>
 
-        <item name="android:windowBackground">#F2F2F7</item>
-        <item name="colorSurface">#FFFFFF</item>
-        <item name="colorOnSurface">#1C1C1E</item>
+        <item name="android:windowBackground">@color/bg_screen</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
 
-        <item name="editTextColor">#1C1C1E</item>
-        <item name="android:textColorHint">#8E8E93</item>
+        <item name="editTextColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
 
         <item name="android:fontFamily">sans-serif</item>
         <item name="fontFamily">sans-serif</item>
 
         <item name="materialAlertDialogTheme">@style/ThemeOverlay.App.MaterialAlertDialog</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.App.Dialog" parent="">
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="Widget.App.Button.TextButton" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/accent_blue</item>
+        <item name="android:textAllCaps">false</item>
     </style>
 
     <style name="ThemeOverlay.App.MaterialAlertDialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
@@ -33,25 +46,13 @@
         <item name="buttonBarPositiveButtonStyle">@style/Widget.App.Button.TextButton</item>
         <item name="buttonBarNegativeButtonStyle">@style/Widget.App.Button.TextButton</item>
         <item name="buttonBarNeutralButtonStyle">@style/Widget.App.Button.TextButton</item>
-    </style>
-
-    <style name="ShapeAppearanceOverlay.App.Dialog" parent="">
-        <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">20dp</item>
+        <item name="android:background">@color/surface</item>
     </style>
 
     <style name="MaterialAlertDialog.App.Title.Text" parent="MaterialAlertDialog.MaterialComponents.Title.Text">
         <item name="android:textSize">20sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:letterSpacing">-0.02</item>
-        <item name="android:textColor">#1C1C1E</item>
-    </style>
-
-    <style name="Widget.App.Button.TextButton" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
-        <item name="android:textColor">#007AFF</item>
-        <item name="android:textSize">17sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:letterSpacing">-0.01</item>
-        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/text_primary</item>
     </style>
 </resources>

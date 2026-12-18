@@ -4,15 +4,15 @@
     android:layout_height="wrap_content"
     android:orientation="vertical"
     android:padding="24dp"
-    android:background="#FFFFFF">
+    android:background="@color/surface">
 
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="انتخاب زمان شروع"
+        android:text="@string/alarm_pick_start_time"
         android:textSize="13sp"
         android:textStyle="bold"
-        android:textColor="#1C1C1E"
+        android:textColor="@color/text_primary"
         android:layout_marginBottom="8dp"/>
 
     <TimePicker
@@ -28,10 +28,10 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="مدت زمان (دقیقه)"
+        android:text="@string/alarm_duration_minutes"
         android:textSize="13sp"
         android:textStyle="bold"
-        android:textColor="#1C1C1E"
+        android:textColor="@color/text_primary"
         android:layout_marginTop="16dp"
         android:layout_marginBottom="8dp"/>
 
@@ -47,8 +47,8 @@
             android:layout_height="match_parent"
             android:text="-"
             android:textSize="20sp"
-            android:backgroundTint="#2196F3"
-            android:textColor="#FFFFFF"/>
+            android:backgroundTint="@color/accent_blue"
+            android:textColor="@color/text_on_accent"/>
 
         <EditText
             android:id="@+id/durationInput"
@@ -60,7 +60,7 @@
             android:inputType="number"
             android:background="@drawable/bg_input_samsung"
             android:layout_marginHorizontal="8dp"
-            android:textColor="#1C1C1E"
+            android:textColor="@color/text_primary"
             android:textSize="18sp"/>
 
         <Button
@@ -69,8 +69,8 @@
             android:layout_height="match_parent"
             android:text="+"
             android:textSize="20sp"
-            android:backgroundTint="#2196F3"
-            android:textColor="#FFFFFF"/>
+            android:backgroundTint="@color/accent_blue"
+            android:textColor="@color/text_on_accent"/>
     </LinearLayout>
 
 </LinearLayout>
