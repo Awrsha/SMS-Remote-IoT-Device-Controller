@@ -19,7 +19,7 @@
         android:paddingEnd="16dp"
         android:paddingTop="12dp"
         android:paddingBottom="12dp"
-        android:maxWidth="280dp">
+        android:maxWidth="300dp">
 
         <TextView
             android:id="@+id/contentText"
