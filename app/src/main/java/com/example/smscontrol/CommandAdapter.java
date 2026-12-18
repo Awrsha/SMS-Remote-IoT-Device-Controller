@@ -120,7 +120,7 @@ public class CommandAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
         else if (command.isLoading()) {
             stopHeartbeat(holder);
             holder.cardView.setCardBackgroundColor(surfaceColor);
-            holder.cardView.setCardElevation(dp(context, 0));
+            holder.cardView.setCardElevation(dp(context, 1));
             holder.progressBar.setVisibility(View.VISIBLE);
             holder.iconText.setAlpha(0.3f);
             holder.iconImage.setAlpha(0.3f);
@@ -130,7 +130,7 @@ public class CommandAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
         } else {
             stopHeartbeat(holder);
             holder.cardView.setCardBackgroundColor(surfaceColor);
-            holder.cardView.setCardElevation(dp(context, 0));
+            holder.cardView.setCardElevation(dp(context, 1));
             holder.progressBar.setVisibility(View.GONE);
             holder.iconText.setAlpha(1.0f);
             holder.iconImage.setAlpha(1.0f);

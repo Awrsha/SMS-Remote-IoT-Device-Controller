@@ -1206,34 +1206,30 @@ public class MainActivity extends AppCompatActivity {
             showCommandOptionsDialog(item, position);
         });
 
-        GridLayoutManager gridLayoutManager = new GridLayoutManager(this, 6);
+        int availableWidthDp = (int) (commandsRecyclerView.getResources().getDisplayMetrics().widthPixels
+                / commandsRecyclerView.getResources().getDisplayMetrics().density);
+        int columnCount;
+        if (availableWidthDp >= 840) {
+            columnCount = 5;
+        } else if (availableWidthDp >= 600) {
+            columnCount = 4;
+        } else if (availableWidthDp < 360) {
+            columnCount = 2;
+        } else {
+            columnCount = 3;
+        }
+
+        GridLayoutManager gridLayoutManager = new GridLayoutManager(this, columnCount);
         gridLayoutManager.setSpanSizeLookup(new GridLayoutManager.SpanSizeLookup() {
             @Override
             public int getSpanSize(int position) {
-                if (position < 0 || position >= commandList.size()) return 2;
+                if (position < 0 || position >= commandList.size()) return 1;
                 CommandItem item = commandList.get(position);
-                if (item.isHeader()) return 6; // section header: full row alone
+                if (item.isHeader()) return columnCount;
                 String key = item.getCommandKey();
-                if (key == null) return 2;
-                switch (key) {
-                    case "alarms":
-                        return 6; // full row alone
-                    case "fan":
-                    case "temp":
-                        return 3; // two per row
-                    case "status":
-                    case "sensors":
-                    case "rtc":
-                    case "alarm1":
-                    case "alarm2":
-                    case "alarm3":
-                    case "l1":
-                    case "l2":
-                    case "water":
-                        return 2; // three per row
-                    default:
-                        return 2; // custom/user-added commands: three per row
-                }
+                if ("alarms".equals(key)) return columnCount;
+                if (("fan".equals(key) || "temp".equals(key)) && columnCount >= 4) return 2;
+                return 1;
             }
         });
         commandsRecyclerView.setLayoutManager(gridLayoutManager);

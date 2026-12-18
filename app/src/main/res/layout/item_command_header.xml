@@ -3,8 +3,8 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="horizontal"
-    android:paddingTop="14dp"
-    android:paddingBottom="6dp"
+    android:paddingTop="18dp"
+    android:paddingBottom="8dp"
     android:paddingStart="4dp"
     android:paddingEnd="4dp">
 
